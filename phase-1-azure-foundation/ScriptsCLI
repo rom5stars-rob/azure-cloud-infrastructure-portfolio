@@ -1,0 +1,67 @@
+az account show --output table
+
+az account list --output table
+
+az account set --subscription "MY-SUBSCRIPTION-ID"
+
+1. Create the resource group
+
+az group create \
+  --name rg-azure-portfolio \
+  --location southeastasia \
+  --tags Project=AZ104Portfolio Environment=Lab Owner=Student
+
+Verify:
+az group show \
+  --name rg-azure-portfolio \
+  --output table
+
+2. Create the virtual network
+
+az network vnet create \
+  --resource-group rg-azure-portfolio \
+  --name vnet-portfolio \
+  --address-prefix 10.0.0.0/16 \
+  --subnet-name snet-servers \
+  --subnet-prefix 10.0.1.0/24
+
+Create the second subnet:
+az network vnet subnet create \
+  --resource-group rg-azure-portfolio \
+  --vnet-name vnet-portfolio \
+  --name snet-management \
+  --address-prefix 10.0.2.0/24
+
+Verify:
+az network vnet subnet list \
+  --resource-group rg-azure-portfolio \
+  --vnet-name vnet-portfolio \
+  --output table
+
+3. Create Network Security Groups
+
+az network nsg create \
+  --resource-group rg-azure-portfolio \
+  --name nsg-servers \
+  --location southeastasia
+
+Create the second NSG:
+az network nsg create \
+  --resource-group rg-azure-portfolio \
+  --name nsg-management \
+  --location southeastasia
+
+Associate them with their respective subnets:
+
+az network vnet subnet update \
+  --resource-group rg-azure-portfolio \
+  --vnet-name vnet-portfolio \
+  --name snet-servers \
+  --network-security-group nsg-servers
+
+az network vnet subnet update \
+  --resource-group rg-azure-portfolio \
+  --vnet-name vnet-portfolio \
+  --name snet-management \
+  --network-security-group nsg-management
+
