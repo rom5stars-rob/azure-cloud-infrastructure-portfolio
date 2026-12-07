@@ -63,15 +63,19 @@ Associated each NSG with its respective subnet.
 
 ## 6. Validation Results
 
-- [ ] Resource Group verified
-- [ ] Virtual Network verified
-- [ ] Subnets verified
-- [ ] NSGs verified
-- [ ] NSG associations verified
+- [/] Resource Group verified
+- [/] Virtual Network verified
+- [/] Subnets verified
+- [/] NSGs verified
+- [/] NSG associations verified
 
 ## 7. Lessons Learned
 
-
+- Learned how Azure Resource Groups organize resources.
+- Understood VNet address spaces and subnet allocation.
+- Learned how Network Security Groups control network traffic.
+- Practiced associating NSGs with Azure subnets.
+- Gained hands-on experience using Azure CLI.
 
 ## 8. Next Phase
 
