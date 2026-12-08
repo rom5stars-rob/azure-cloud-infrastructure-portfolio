@@ -20,7 +20,7 @@ The objective is to build a structured network environment that will host Window
 
 | Resource | Name | Configuration |
 |---|---|---|
-| Resource Group | rg-azure-portfolio | Southeast Asia |
+| Resource Group | rg-azure-portfolio | EastUS |
 | Virtual Network | vnet-portfolio | 10.0.0.0/16 |
 | Subnet 1 | snet-servers | 10.0.1.0/24 |
 | Subnet 2 | snet-management | 10.0.2.0/24 |
