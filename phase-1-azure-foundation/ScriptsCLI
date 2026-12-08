@@ -8,7 +8,7 @@ az account set --subscription "MY-SUBSCRIPTION-ID"
 
 az group create \
   --name rg-azure-portfolio \
-  --location southeastasia \
+  --location eastus \
   --tags Project=AZ104Portfolio Environment=Lab Owner=Student
 
 Verify:
@@ -43,13 +43,13 @@ az network vnet subnet list \
 az network nsg create \
   --resource-group rg-azure-portfolio \
   --name nsg-servers \
-  --location southeastasia
+  --location eastus
 
 Create the second NSG:
 az network nsg create \
   --resource-group rg-azure-portfolio \
   --name nsg-management \
-  --location southeastasia
+  --location eastus
 
 Associate them with their respective subnets:
 
