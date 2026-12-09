@@ -79,6 +79,24 @@ Deployment screenshots will be stored in the screenshots folder.
 
 This phase demonstrates practical knowledge of Azure virtual machine deployment, virtual networking, operating system administration, and secure remote access.
 
+## Windows Server Deployment
+
+- [x] Verify VNet region
+- [x] Configure management subnet
+- [x] Configure NSG
+- [x] Deploy Windows Server VM
+- [ ] Test RDP connectivity
+
+### Windows VM Configuration
+
+- VM Name: vm-windows01
+- Region: East US
+- Operating System: Windows Server 2022
+- Virtual Network: vnet-portfolio
+- Subnet: snet-management
+- NSG: nsg-management
+
+
 ## 8. Next Phase
 
 Phase 3 – Azure Storage and Governance.
