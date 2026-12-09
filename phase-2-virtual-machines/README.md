@@ -85,7 +85,7 @@ This phase demonstrates practical knowledge of Azure virtual machine deployment,
 - [x] Configure management subnet
 - [x] Configure NSG
 - [x] Deploy Windows Server VM
-- [ ] Test RDP connectivity
+- [x] Test RDP connectivity
 
 ### Windows VM Configuration
 
@@ -95,6 +95,40 @@ This phase demonstrates practical knowledge of Azure virtual machine deployment,
 - Virtual Network: vnet-portfolio
 - Subnet: snet-management
 - NSG: nsg-management
+
+
+## Windows Server Remote Administration
+
+### RDP Configuration
+
+- [x] Windows Server VM deployed
+- [x] RDP inbound security rule verified
+- [x] Remote Desktop connection tested
+- [x] Windows Server login successful
+- [x] Hostname verified
+- [x] Private IP verified
+
+### Windows Server Verification
+
+Hostname: vm-windows01
+
+Operating System: Windows Server 2022
+
+Remote Administration: RDP
+
+### Evidence
+
+Screenshots:
+- Windows Server desktop
+- Hostname verification
+- IP configuration
+
+### Skills Demonstrated
+
+- Remote Desktop Protocol (RDP)
+- Windows Server administration
+- Azure NSG configuration
+- Network connectivity troubleshooting
 
 
 ## 8. Next Phase
