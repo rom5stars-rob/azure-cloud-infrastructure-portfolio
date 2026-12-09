@@ -52,14 +52,14 @@ Deployment screenshots will be stored in the screenshots folder.
 
 ## 5. Implementation Tasks
 
-- [ ] Verify existing Azure networking resources.
-- [ ] Deploy Windows Server VM.
-- [ ] Deploy Ubuntu Linux VM.
-- [ ] Configure network interfaces.
-- [ ] Configure secure remote access.
-- [ ] Test connectivity.
-- [ ] Capture deployment screenshots.
-- [ ] Document troubleshooting and lessons learned.
+- [x] Verify existing Azure networking resources.
+- [x] Deploy Windows Server VM.
+- [x] Deploy Ubuntu Linux VM.
+- [x] Configure network interfaces.
+- [x] Configure secure remote access.
+- [x] Test connectivity.
+- [] Capture deployment screenshots.
+- [] Document troubleshooting and lessons learned.
 
 ## 6. Technologies Used
 
@@ -187,7 +187,7 @@ Commands practiced:
 - [x] Private IP address checked
 - [x] Memory checked
 - [x] Disk capacity checked
-- [ ] Network connectivity tested
+- [x] Network connectivity tested
 
 ### Administration Commands
 
@@ -203,6 +203,37 @@ ping -c 4 8.8.8.8
 - SSH authentication using public/private key pair
 - SSH inbound access restricted to authorized IP
 - Private key stored securely outside GitHub
+
+
+## Private Network Connectivity Testing
+
+### Objective
+
+Test private IP communication between Windows Server and Ubuntu Server.
+
+### Test Results
+
+| Test | Result |
+|---|---|
+| Ubuntu to Windows | Connecting |
+| Windows to Ubuntu | Connecting |
+
+### Network Configuration
+
+- Windows VM: vm-windows01
+- Linux VM: vm-ubuntu01
+- Region: East US
+- Network: Azure Virtual Network
+- Communication: Private IP
+
+### Skills Demonstrated
+
+- Private IP communication
+- ICMP troubleshooting
+- Network Security Groups
+- Windows Firewall
+- Linux firewall administration
+- Azure network troubleshooting
 
 
 ## 8. Next Phase
