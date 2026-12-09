@@ -21,7 +21,7 @@ This phase focuses on deploying Windows Server and Ubuntu Linux virtual machines
 | Virtual Network | `vnet-portfolio` |
 | Windows VM Subnet | `snet-management` |
 | Ubuntu VM Subnet | `snet-servers` |
-| Region | Southeast Asia |
+| Region | EastUS |
 
 ## 4. Planned Virtual Machines
 
@@ -36,6 +36,19 @@ This phase focuses on deploying Windows Server and Ubuntu Linux virtual machines
 - VM Name: `vm-ubuntu01`
 - Operating System: Ubuntu Server
 - Subnet: `snet-servers`
+
+## Security Configuration
+
+- Restrict RDP access to authorized IP addresses.
+- Restrict SSH access to authorized IP addresses.
+- Apply least-privilege access.
+- Avoid exposing administrative ports to the entire Internet.
+- Enable automatic shutdown to control costs.
+
+## Evidence and Screenshots
+
+Deployment screenshots will be stored in the screenshots folder.
+
 
 ## 5. Implementation Tasks
 
@@ -56,6 +69,11 @@ This phase focuses on deploying Windows Server and Ubuntu Linux virtual machines
 - Network Security Groups
 - Azure Portal
 - GitHub
+- Windows Server Administration
+- Linux Administration
+- Network Troubleshooting
+- Azure Resource Management
+- Cloud Cost Optimization
 
 ## 7. Learning Outcomes
 
