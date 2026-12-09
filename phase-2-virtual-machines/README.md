@@ -131,6 +131,80 @@ Screenshots:
 - Network connectivity troubleshooting
 
 
+## Ubuntu Server Deployment
+
+### VM Configuration
+
+- VM Name: vm-ubuntu01
+- Region: East US
+- Operating System: Ubuntu Server 24.04 LTS
+- Virtual Network: vnet-portfolio
+- Subnet: snet-servers
+- Authentication: SSH Public Key
+
+### Deployment Checklist
+
+- [x] Ubuntu VM deployed
+- [x] SSH inbound security rule configured
+- [x] SSH access restricted to authorized IP
+- [x] SSH connection successful
+- [x] Hostname verified
+- [x] Operating system verified
+- [x] Private IP verified
+
+### Linux Administration
+
+### login
+ssh -i <private-key-file-path> azureuser@20.115.104.72
+
+Commands practiced:
+
+- hostname
+- cat /etc/os-release
+- ip addr
+- free -h
+
+### Evidence
+
+- Ubuntu VM Overview
+- Ubuntu Networking Configuration
+- NSG SSH Inbound Rule
+- Successful SSH Connection
+- Linux System Verification
+
+## Ubuntu SSH Connectivity Testing
+
+### SSH Configuration
+
+- [x] Ubuntu VM deployed
+- [x] SSH inbound rule configured
+- [x] SSH connection established
+
+### Linux Verification
+
+- [x] Hostname checked
+- [x] Operating system checked
+- [x] Private IP address checked
+- [x] Memory checked
+- [x] Disk capacity checked
+- [ ] Network connectivity tested
+
+### Administration Commands
+
+hostname
+cat /etc/os-release
+hostname -I
+free -h
+df -h
+ping -c 4 8.8.8.8
+
+### Security
+
+- SSH authentication using public/private key pair
+- SSH inbound access restricted to authorized IP
+- Private key stored securely outside GitHub
+
+
 ## 8. Next Phase
 
 Phase 3 – Azure Storage and Governance.
