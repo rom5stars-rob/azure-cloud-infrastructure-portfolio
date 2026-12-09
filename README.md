@@ -27,6 +27,6 @@ Implemented infrastructure:
    - Configure VM networking
    - Remote access and connectivity testing
      
-[View Phase 1 Documentation](phase-2-virtual-machines/README.md)
+[View Phase 2 Documentation](phase-2-virtual-machines/README.md)
 
-[View Phase 1 Screenshots](screenshots/phase-2/)
+[View Phase 2 Screenshots](screenshots/phase-2/)
