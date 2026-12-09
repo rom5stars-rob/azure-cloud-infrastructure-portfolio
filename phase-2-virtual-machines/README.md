@@ -215,8 +215,8 @@ Test private IP communication between Windows Server and Ubuntu Server.
 
 | Test | Result |
 |---|---|
-| Ubuntu to Windows | Connecting |
-| Windows to Ubuntu | Connecting |
+| Ubuntu to Windows | Connected |
+| Windows to Ubuntu | Connected |
 
 ### Network Configuration
 
@@ -234,6 +234,68 @@ Test private IP communication between Windows Server and Ubuntu Server.
 - Windows Firewall
 - Linux firewall administration
 - Azure network troubleshooting
+
+- 
+# Azure Network Topology – Phase 2
+
+## Architecture Overview
+
+Region: East US
+
+Virtual Network: vnet-portfolio
+
+### Virtual Machines
+
+| VM | Operating System | Private IP |
+|---|---|---|
+| vm-windows01 | Windows Server 2022 | 10.0.2.4 |
+| vm-ubuntu01 | Ubuntu Server | 10.0.1.4 |
+
+### Network Architecture
+
+```mermaid
+flowchart TB
+    VNET["Azure VNet<br/>vnet-portfolio<br/>East US"]
+
+    subgraph WIN["Management Subnet"]
+        W["Windows Server 2022<br/>vm-windows01<br/>10.0.2.4"]
+    end
+
+    subgraph LIN["Server Subnet"]
+        U["Ubuntu Server<br/>vm-ubuntu01<br/>10.0.1.4"]
+    end
+
+    VNET --- WIN
+    VNET --- LIN
+    W <-->|Private IP communication| U
+```
+
+### Connectivity Tests
+
+| Test | Result |
+|---|---|
+| Ubuntu to Windows ICMP | Successful |
+| Windows to Ubuntu ICMP | Successful |
+| Windows to Ubuntu TCP 22 | Successful |
+| Ubuntu to Windows TCP 3389 | Successful |
+
+### Security
+
+- RDP restricted to authorized source IP.
+- SSH restricted to authorized source IP.
+- Private communication tested between subnets.
+- NSG rules inspected.
+
+### Skills Demonstrated
+
+- Azure VNet
+- Azure Subnets
+- Network Security Groups
+- Windows Server Networking
+- Linux Networking
+- TCP Connectivity Testing
+- ICMP Troubleshooting
+
 
 
 ## 8. Next Phase
