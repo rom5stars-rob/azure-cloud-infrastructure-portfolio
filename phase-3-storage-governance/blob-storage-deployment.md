@@ -23,7 +23,7 @@ This exercise demonstrates how to create a Blob container, upload files, and ver
 2. Navigated to Data Storage → Containers.
 3. Created a new Blob container.
 4. Configured anonymous access as Private.
-5. Uploaded a sample text file named `phase3-blob-test.txt`.
+5. Uploaded a sample text file named `deployment.json`.
 6. Verified that the uploaded file appeared in the container.
 7. Reviewed the Blob properties.
 
