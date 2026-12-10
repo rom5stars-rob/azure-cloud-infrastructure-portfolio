@@ -58,8 +58,8 @@ Deployment screenshots will be stored in the screenshots folder.
 - [x] Configure network interfaces.
 - [x] Configure secure remote access.
 - [x] Test connectivity.
-- [] Capture deployment screenshots.
-- [] Document troubleshooting and lessons learned.
+- [x] Capture deployment screenshots.
+- [x] Document troubleshooting and lessons learned.
 
 ## 6. Technologies Used
 
