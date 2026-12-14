@@ -148,8 +148,8 @@ By completing this phase, I aim to demonstrate the ability to:
 ## 7. Phase 4 Completion Checklist
 
 - [x] Step 1 – Azure Monitor and VM Metrics
-- [ ] Step 2 – Create Log Analytics Workspace
-- [ ] Step 3 – Configure Azure Monitor Alerts
+- [x] Step 2 – Create Log Analytics Workspace
+- [x] Step 3 – Configure Azure Monitor Alerts
 - [ ] Step 4 – Practice KQL Queries
 - [ ] Step 5 – Security and Infrastructure Troubleshooting
 
