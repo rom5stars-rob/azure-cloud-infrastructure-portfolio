@@ -1,162 +1,185 @@
 # Phase 4 – Azure Security and Monitoring
 
-## 1. Overview
+## 1. Project Overview
 
-Phase 4 focuses on implementing Azure security and monitoring capabilities to maintain the availability, performance, and security of cloud infrastructure.
+Phase 4 focuses on implementing Azure monitoring, security, log analysis, and infrastructure troubleshooting capabilities.
 
-This phase demonstrates practical experience using Azure Monitor, Log Analytics, monitoring alerts, Kusto Query Language (KQL), and infrastructure troubleshooting.
+This phase uses Windows Server and Ubuntu Linux virtual machines deployed in Microsoft Azure.
 
-The activities are performed using the existing Azure infrastructure deployed in the previous phases.
+The project demonstrates practical experience with Azure Monitor, Log Analytics Workspace, Azure Monitor Agent, Data Collection Rules, Azure Monitor Alerts, Kusto Query Language (KQL), Network Security Groups, and Azure Network Watcher.
 
-## 2. Objectives
+## 2. Project Objectives
 
-- Monitor Windows Server and Ubuntu virtual machines.
-- Configure Azure Log Analytics Workspace.
-- Implement Azure Monitor alerts.
-- Perform basic log analysis using Kusto Query Language (KQL).
-- Practice troubleshooting Azure infrastructure issues.
-- Understand secure virtual machine access and monitoring.
-- Document technical activities and verification results.
+- Monitor Azure virtual machine performance.
+- Configure centralized log collection.
+- Implement Azure Monitor metric alerts.
+- Configure email notifications using Action Groups.
+- Analyze Windows and Linux logs using KQL.
+- Monitor CPU performance.
+- Review network security configurations.
+- Troubleshoot Azure virtual machine connectivity.
+- Investigate allowed and denied network traffic.
 
 ## 3. Project Environment
 
-| Component | Description |
+| Component | Configuration |
 |---|---|
 | Cloud Platform | Microsoft Azure |
 | Operating Systems | Windows Server and Ubuntu Linux |
-| Monitoring Service | Azure Monitor |
+| Monitoring | Azure Monitor |
 | Log Management | Log Analytics Workspace |
-| Alerting | Azure Monitor Alerts |
-| Query Language | Kusto Query Language (KQL) |
+| Monitoring Agent | Azure Monitor Agent |
+| Data Collection | Data Collection Rules |
+| Alerting | Azure Monitor Metric Alerts |
+| Notifications | Azure Monitor Action Groups |
+| Query Language | Kusto Query Language |
+| Network Security | Network Security Groups |
+| Network Diagnostics | Azure Network Watcher |
 | Documentation | GitHub |
 
 ## 4. Phase 4 Activities
 
-### Step 1 – Azure Monitor and VM Metrics
-
-**Objective:** Monitor the performance of Windows Server and Ubuntu virtual machines.
+### Step 1 – Azure Monitor and Virtual Machine Metrics
 
 Activities:
-- Access Azure Monitor.
-- Open Windows Server monitoring metrics.
-- Open Ubuntu monitoring metrics.
-- Verify CPU Percentage metrics.
+- Accessed Azure Monitor.
+- Reviewed Windows Server performance metrics.
+- Reviewed Ubuntu Linux performance metrics.
+- Verified CPU Percentage metrics.
 
-Expected deliverables:
-- Azure Monitor overview screenshot.
-- Windows Server CPU metrics screenshot.
-- Ubuntu CPU metrics screenshot.
+Result: Successfully accessed and verified monitoring metrics for both virtual machines.
 
-Status: COMPLETED
+**Status: COMPLETED**
 
-### Step 2 – Create Log Analytics Workspace
-
-**Objective:** Configure centralized log collection and analysis.
+### Step 2 – Log Analytics Workspace and Data Collection
 
 Activities:
-- Create an Azure Log Analytics Workspace.
-- Review workspace configuration.
-- Connect supported monitoring data sources.
-- Verify that logs are being collected.
+- Created a Log Analytics Workspace.
+- Configured Windows Event Log collection.
+- Configured Ubuntu Syslog collection.
+- Created Data Collection Rules.
+- Configured Azure Monitor Agent.
+- Executed KQL queries to verify log collection.
+- Verified heartbeat records from both virtual machines.
 
-Expected deliverables:
-- Workspace configuration screenshot.
-- Data collection verification screenshot.
-- Documentation of workspace settings.
+Result:
+- Windows Event records successfully received.
+- Ubuntu Syslog records successfully received.
+- Heartbeat records verified for both virtual machines.
 
-Status: PENDING
+**Status: COMPLETED**
 
-### Step 3 – Configure Azure Monitor Alerts
-
-**Objective:** Configure alerts to identify potential infrastructure performance issues.
-
-Activities:
-- Create an Azure Monitor alert rule.
-- Configure a CPU utilization condition.
-- Configure an action group.
-- Review alert evaluation and notification settings.
-- Test alert functionality where practical.
-
-Expected deliverables:
-- Alert rule configuration screenshot.
-- Action group screenshot.
-- Alert verification screenshot.
-
-Status: PENDING
-
-### Step 4 – Practice KQL Queries
-
-**Objective:** Learn how to analyze collected monitoring data using Kusto Query Language.
+### Step 3 – Azure Monitor Alerts
 
 Activities:
-- Open Log Analytics Logs.
-- Explore available tables.
-- Execute basic KQL queries.
-- Analyze virtual machine performance and activity logs.
-- Document useful queries and their results.
+- Created a CPU Percentage metric alert.
+- Configured an 80% static threshold.
+- Configured average aggregation.
+- Set a five-minute evaluation frequency and window.
+- Created an Azure Monitor Action Group.
+- Configured email notifications.
+- Deployed and enabled the alert rule.
+- Tested Action Group email delivery.
 
-Expected deliverables:
-- KQL query examples.
-- Query execution screenshots.
-- Explanation of query results.
+Result:
+- Alert rule successfully deployed.
+- Alert rule enabled.
+- Action Group test succeeded.
+- Test email successfully received.
 
-Status: PENDING
+Note: The Action Group notification was tested successfully. An actual CPU threshold breach was not simulated.
+
+**Status: COMPLETED**
+
+### Step 4 – Kusto Query Language (KQL) Practice
+
+Activities:
+- Filtered Windows Event Logs.
+- Analyzed Windows Event severity levels.
+- Analyzed Ubuntu Syslog records.
+- Verified virtual machine heartbeat records.
+- Configured Windows CPU performance counter collection.
+- Calculated average and maximum CPU utilization.
+- Generated a CPU performance time-series chart.
+
+Result: Successfully completed five KQL exercises using Azure Log Analytics.
+
+**Status: COMPLETED**
 
 ### Step 5 – Security and Infrastructure Troubleshooting
 
-**Objective:** Practice identifying and troubleshooting common Azure infrastructure problems.
-
 Activities:
-- Review virtual machine access and security configurations.
-- Review Network Security Groups.
-- Verify network connectivity.
-- Investigate simulated VM or network issues.
-- Review monitoring data and logs.
-- Document troubleshooting procedures and resolutions.
+- Reviewed Windows and Ubuntu Network Security Groups.
+- Inspected effective security rules.
+- Verified RDP and SSH traffic permissions.
+- Tested Ubuntu-to-Windows connectivity.
+- Tested Windows-to-Ubuntu connectivity.
+- Used Azure Network Watcher Connection Troubleshoot.
+- Used IP Flow Verify to investigate allowed and denied traffic.
+- Identified DefaultRule_DenyAllInBound during an inbound traffic denial test.
 
-Expected deliverables:
-- Security configuration screenshots.
-- Troubleshooting test results.
-- Documented issues and resolutions.
+Result:
+- Both VM connectivity tests succeeded.
+- Both intended communication paths were allowed by effective security rules.
+- SSH traffic was allowed by IP Flow Verify.
+- Simulated traffic to port 65000 was denied by DefaultRule_DenyAllInBound.
 
-Status: PENDING
+**STATUS: COMPLETED**
 
 ## 5. Skills Demonstrated
 
+### Azure Monitoring and Administration
 - Azure Monitor
-- Azure Log Analytics
+- Log Analytics Workspace
+- Azure Monitor Agent
+- Data Collection Rules
 - Azure Monitor Alerts
 - Action Groups
-- Kusto Query Language (KQL)
-- Virtual Machine Monitoring
-- Windows Server Administration
-- Ubuntu Linux Administration
-- Network Troubleshooting
-- Cloud Infrastructure Security
 
-## 6. Learning Outcomes
+### Log Analysis
+- Kusto Query Language
+- Windows Event Log Analysis
+- Ubuntu Syslog Analysis
+- Heartbeat Monitoring
+- Performance Counter Analysis
+- CPU Performance Monitoring
 
-By completing this phase, I aim to demonstrate the ability to:
+### Network Security and Troubleshooting
+- Network Security Groups
+- Effective Security Rules
+- Azure Network Watcher
+- Connection Troubleshoot
+- IP Flow Verify
+- RDP and SSH Connectivity
+- TCP/IP Troubleshooting
 
-- Monitor Azure virtual machine performance.
-- Centralize and analyze infrastructure logs.
-- Configure monitoring alerts.
-- Analyze operational data using KQL.
-- Identify and troubleshoot infrastructure issues.
-- Apply basic cloud security and monitoring practices.
-
-## 7. Phase 4 Completion Checklist
+## 6. Phase 4 Completion Checklist
 
 - [x] Step 1 – Azure Monitor and VM Metrics
-- [x] Step 2 – Create Log Analytics Workspace
-- [x] Step 3 – Configure Azure Monitor Alerts
-- [ ] Step 4 – Practice KQL Queries
-- [ ] Step 5 – Security and Infrastructure Troubleshooting
+- [x] Step 2 – Log Analytics Workspace
+- [x] Step 3 – Azure Monitor Alerts
+- [x] Step 4 – KQL Queries
+- [x] Step 5 – Security and Infrastructure Troubleshooting
+
+## 7. Learning Outcomes
+
+Through this phase, I gained hands-on experience in:
+
+- Monitoring Azure virtual machine performance.
+- Centralizing and analyzing Windows and Linux logs.
+- Creating alert rules and configuring email notifications.
+- Using KQL to investigate infrastructure events.
+- Analyzing CPU performance data.
+- Reviewing network security configurations.
+- Troubleshooting connectivity between Azure virtual machines.
+- Identifying allowed and denied network traffic.
 
 ## 8. Conclusion
 
-Phase 4 provides practical experience in Azure security, monitoring, and troubleshooting.
+Successfully completed Phase 4 of my Azure Cloud Infrastructure Portfolio.
 
-These activities help develop the skills required to monitor, maintain, and support cloud infrastructure in a real-world IT environment.
+This phase provided practical experience in Azure monitoring, log analysis, alert configuration, network security, and infrastructure troubleshooting.
 
-**Current Status: IN PROGRESS**
+The activities helped strengthen my understanding of cloud infrastructure administration and developed practical skills relevant to Azure Administrator and Cloud Systems Administrator responsibilities.
+
+**PHASE 4 STATUS: COMPLETED**
